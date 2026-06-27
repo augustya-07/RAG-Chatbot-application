@@ -1,0 +1,66 @@
+# LLM Providers
+openai
+mistralai
+
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-mistralai
+langchain-text-splitters
+
+# Vector Databases
+chromadb
+faiss-cpu
+qdrant-client
+pinecone
+
+# Embeddings & NLP
+sentence-transformers
+transformers
+torch
+tiktoken
+
+# Document Processing
+pypdf
+pdfplumber
+pymupdf
+python-docx
+docx2txt
+openpyxl
+beautifulsoup4
+lxml
+html2text
+
+# Data Handling
+pandas
+numpy
+
+# RAG & Retrieval
+rank-bm25
+rapidfuzz
+
+# API Framework
+fastapi
+uvicorn
+python-multipart
+
+# Environment Variables
+python-dotenv
+
+# Validation & Config
+pydantic
+pydantic-settings
+
+
+
+# Database
+sqlalchemy
+
+# Utilities
+tqdm
+requests
+
+#UI
+streamlit

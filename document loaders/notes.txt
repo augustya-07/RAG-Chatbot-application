@@ -1,0 +1,58 @@
+1. Tell me about yourself.
+Answer:
+“My name is Augustya Nandan singh ,I am from Gorakhpur ,Uttar pradesh.I have done my schooling from Abc public school, and currently pursuing my btech in Computer science and Design from Galgotias college of Engineering and Technology, Greater Noida.
+While pursuing Btech, I have acquired skill in problem solving, Full stack MERN-stack web development,
+Data structure & algorithm,Python programming and Machine learning.
+I have done project of making a "React based quiz app", "movie recommendation system which work content based filtering", "Todo app".
+I am quick learner and looking for an opportunity to start my career in IT sector.”
+
+
+2. What are your strengths?
+Answer:
+“My strengths are problem-solving, quick learning, and a positive attitude. I also have basic knowledge of coding and I am always ready to learn new technologies.”
+
+
+3. What are your weaknesses?
+Answer:
+“I am still improving my practical experience in real-world projects, but I am working on it by practicing coding and learning online.”
+
+
+4. Why do you want to join IT field?
+Answer:
+“I am interested in technology and programming. I enjoy solving problems using code, and the IT field gives me a chance to learn and grow continuously.”
+
+
+5. Why should we hire you?
+Answer:
+“I am a fresher but I have a strong foundation in computer science. I am eager to learn, hardworking, and I will give my best to contribute to the company.”
+
+
+6. Where do you see yourself in 5 years?
+Answer:
+“In 5 years, I want to become a skilled software professional, take more responsibilities, and grow within the company.”
+
+
+7. Are you willing to relocate?
+Answer:
+“Yes, I am open to relocation for better learning and career growth.”
+
+
+8. Do you prefer working alone or in a team?
+Answer:
+“I am comfortable with both. I can work independently, but I enjoy teamwork because we can learn from each other.”
+
+
+9. What are your technical skills?
+Answer:
+“I have basic knowledge of programming languages like [Java/Python/C++], data structures, and databases. I am also familiar with [any tools like Git, HTML, etc.].”
+
+
+10. Do you have any questions for us?
+Answer:
+“Yes, I would like to know about the training process and growth opportunities in this role.”
+
+
+11. From whom do you get inspiration in this IT sector ?
+Answer:
+"I get inspiration from Sundar Pichai in the IT industry. He comes from a simple background who started from basics and became a leader in the IT industry, achieved great success through hard work and continuous learning.
+His journey motivates me to work hard and keep learning
